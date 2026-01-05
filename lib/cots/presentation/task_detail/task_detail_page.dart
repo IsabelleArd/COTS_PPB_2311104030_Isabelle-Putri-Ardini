@@ -2,7 +2,6 @@ import 'package:cots/cots/data/models/task_model.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import '../../controllers/task_controller.dart';
-import '../../data/models/task_model.dart';
 import '../../design_system/styles.dart';
 
 class TaskDetailPage extends StatefulWidget {
